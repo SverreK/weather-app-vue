@@ -1,0 +1,24 @@
+body {
+  font-family: 'Elms sans', sans-serif;
+  background: radial-gradient(
+    circle at top left,
+    #191970 0%,
+    #764ba2 50%,
+    #1d1d6e 100%
+  );
+  background-size: 400%, 400%;
+  animation: gradientShift 15s ease infinite;
+  min-height: 100vh;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
