@@ -1,11 +1,10 @@
 <script setup lang="ts">
-import Home from './views/Home.vue';
-
+import { RouterView } from 'vue-router'
 </script>
 
 <template>
   <h1>Vær i Norge</h1>
-  <Home />
+  <RouterView />
 
 </template>
 
